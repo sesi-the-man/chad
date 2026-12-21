@@ -1,0 +1,16 @@
+CHAD QR MESH v3 - JLCPCB ORDER NOTES (one 380 x 280 mm stencil)
+
+Panel 288 x 188 mm (fits the 360 x 200 mm valid area of the 380 x 280 standard stencil). Units mm, scale 1:1.
+Material: stainless steel, 0.5 mm (304 stencil foil).
+One stencil = 12 QR meshes (58 x 58 mm) + 20 support grids (14 x 14 mm).
+Everything drawn is cut fully through. Nothing is half-etched or engraved.
+Parts are NOT tabbed: every part is cut out loose. That is intended.
+The small gaps between slits are deliberate retaining bridges (0.3 mm). Do NOT join or "fix" them.
+The CHAD lettering and the small dots/ticks are cut through on purpose.
+
+Files
+qr_mesh_v3-F_Paste.gtp  : all cuts. Slits are 0.12 mm round-ended tracks; holes are filled regions; part outlines are 0.20 mm tracks.
+qr_mesh_v3-Edge_Cuts.gko : outer edge of the panel.
+
+Zip both files together and upload the zip as an SMT stencil order.
+See docs/ordering-jlcpcb.md for every setting and a ready-to-paste Stencil Remark.
