@@ -1,0 +1,105 @@
+name: Fire test report
+description: Share the results of a heat or fire test of a Chad mesh.
+title: "Fire test: "
+labels: ["fire test"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for testing Chad! Please follow the [fire test guide](https://github.com/sesi-the-man/chad/blob/main/docs/fire-test-procedure.md).
+        **Use a demo seed only, and never upload photos of a mesh that holds a real seed.**
+  - type: dropdown
+    id: kind
+    attributes:
+      label: Kind of test
+      options:
+        - Open fire (fireplace, wood stove, fire pit, campfire, burn barrel)
+        - Controlled (kiln, furnace, heat-treat oven)
+        - Real fire (not a planned test)
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Heat source
+      placeholder: e.g. wood fireplace, oak logs
+    validations:
+      required: true
+  - type: input
+    id: peak
+    attributes:
+      label: Peak temperature, and how it was measured
+      placeholder: e.g. 1,050 °C, K-type thermocouple next to the mesh
+    validations:
+      required: true
+  - type: input
+    id: time
+    attributes:
+      label: Time in the fire / time near peak temperature
+      placeholder: e.g. 45 min total, about 20 min above 900 °C
+    validations:
+      required: true
+  - type: dropdown
+    id: setup
+    attributes:
+      label: Setup
+      options:
+        - Inside the Chad case
+        - Inside another enclosure (describe below)
+        - Loose, on a grate
+        - Loose, in the coals
+        - Other (describe below)
+    validations:
+      required: true
+  - type: dropdown
+    id: cooling
+    attributes:
+      label: Cooling
+      options:
+        - Left to cool in the fire
+        - Pulled out hot and cooled in air
+        - Quenched in water
+        - Other (describe below)
+    validations:
+      required: true
+  - type: dropdown
+    id: recoverable
+    attributes:
+      label: Could the full pattern be copied to paper?
+      options:
+        - "Yes"
+        - Partly
+        - "No"
+    validations:
+      required: true
+  - type: dropdown
+    id: copy_scanned
+    attributes:
+      label: Did the paper copy scan to the right seed?
+      options:
+        - "Yes"
+        - "No"
+        - Not tried
+  - type: dropdown
+    id: direct_scan
+    attributes:
+      label: Did the mesh itself scan after the test? (bonus)
+      options:
+        - "Yes"
+        - "No"
+        - Not tried
+  - type: textarea
+    id: damage
+    attributes:
+      label: Warping, scale or other damage
+  - type: textarea
+    id: photos
+    attributes:
+      label: Photos
+      description: Before and after (both sides), plus thermometer readings at peak and during the burn. Drag images here.
+    validations:
+      required: true
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
