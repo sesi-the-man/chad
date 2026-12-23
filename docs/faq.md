@@ -3,6 +3,9 @@
 **What is Chad?**
 A SeedQR backup made of 304 stainless steel. A stencil manufacturer laser-cuts the mesh; you punch out your SeedQR at home. See the [README](../README.md).
 
+**Can I buy one instead of building it?**
+Yes. Ready-to-punch Chad kits are available from the creator at the [BTC Hardware Solutions store](https://btc-hardware-solutions.square.site/product/chad-stainless-steel-seedqr-backup/EUAE25JODVXRX6HJ37F5EJ46).
+
 **Do I use it for a 12-word or a 24-word seed?**
 Either. Chad holds a 25 × 25 SeedQR: choose **Standard** SeedQR for a 12-word seed, or **Compact** SeedQR for a 24-word seed. A 24-word Standard SeedQR (29 × 29) and a 12-word Compact SeedQR (21 × 21) won't fit.
 

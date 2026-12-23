@@ -42,6 +42,8 @@ Most hobby lasers can't do this. Diode and CO₂ lasers generally can't cut stai
 
 A first build costs roughly $100 for 12 meshes, including the punch and filament. See [docs/build-cost.md](docs/build-cost.md). Questions? See the [FAQ](docs/faq.md).
 
+**Rather not order and print the parts yourself?** Ready-to-punch Chad kits are available from the creator at the [BTC Hardware Solutions store](https://btc-hardware-solutions.square.site/product/chad-stainless-steel-seedqr-backup/EUAE25JODVXRX6HJ37F5EJ46).
+
 <p align="center">
   <img src="images/chad_photo_mesh_on_box.jpg" alt="A finished mesh on a dark background" width="400">
 </p>
@@ -84,6 +86,8 @@ Testing assumes the mesh is stored inside something that protects it from impact
 If Chad is useful to you, tips are appreciated:
 
 Lightning: **sesi_the_man@walletofsatoshi.com**
+
+Buying a kit from the [BTC Hardware Solutions store](https://btc-hardware-solutions.square.site/product/chad-stainless-steel-seedqr-backup/EUAE25JODVXRX6HJ37F5EJ46) supports the project too.
 
 **Building and selling Chad?** You're welcome to. If you do, please consider donating a portion of your sales back to the creator at the address above. It's voluntary, but it helps keep the design improving and the documentation up to date.
 
